@@ -1,0 +1,56 @@
+[
+  {
+    "name": "baseline_640",
+    "desc": "YOLO11n baseline, imgsz=640",
+    "model": "yolo11n.pt",
+    "imgsz": 640,
+    "batch": 8,
+    "precision": 0.18253455334668517,
+    "recall": 0.2735270594508131,
+    "mAP50": 0.10107747065873392,
+    "mAP50-95": 0.03275202198652556
+  },
+  {
+    "name": "imgsz_1280",
+    "desc": "YOLO11n, imgsz=1280 (2x resolution)",
+    "model": "yolo11n.pt",
+    "imgsz": 1280,
+    "batch": 4,
+    "precision": 0.26513420567663426,
+    "recall": 0.4822713942948547,
+    "mAP50": 0.21003630525071004,
+    "mAP50-95": 0.0856233117411138
+  },
+  {
+    "name": "imgsz_1280_aug",
+    "desc": "YOLO11n, imgsz=1280 + tuned augmentation",
+    "model": "yolo11n.pt",
+    "imgsz": 1280,
+    "batch": 4,
+    "precision": 0.2730477766515397,
+    "recall": 0.47907224740069315,
+    "mAP50": 0.22896136461833888,
+    "mAP50-95": 0.0857103782084734
+  },
+  {
+    "name": "yolo11s_1280",
+    "desc": "YOLO11s, imgsz=1280 + tuned augmentation",
+    "model": "yolo11s.pt",
+    "imgsz": 1280,
+    "batch": 4,
+    "precision": 0.2943932668372566,
+    "recall": 0.4897360703812317,
+    "mAP50": 0.24544579773923977,
+    "mAP50-95": 0.1003574529464994
+  },
+  {
+    "name": "sahi_sliced",
+    "desc": "SAHI sliced inference (320x320, overlap 0.2) on best weights",
+    "TP": 1705,
+    "FP": 9133,
+    "FN": 2046,
+    "precision": 0.1573,
+    "recall": 0.4545,
+    "F1": 0.2337
+  }
+]

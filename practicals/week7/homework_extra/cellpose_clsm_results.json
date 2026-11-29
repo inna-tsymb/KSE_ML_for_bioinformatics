@@ -1,0 +1,98 @@
+[
+  {
+    "n_objects": 418,
+    "median_area": 978.5,
+    "mean_area": 1308.4473684210527,
+    "coverage": 0.5216,
+    "image": "M1 SMOOTH CD86 10X 2-Orthogonal Projection-04_c1-3",
+    "setting": "default"
+  },
+  {
+    "n_objects": 299,
+    "median_area": 1322.0,
+    "mean_area": 1642.8327759197325,
+    "coverage": 0.4685,
+    "image": "M1 SMOOTH CD86 10X 2-Orthogonal Projection-04_c1-3",
+    "setting": "sensitive"
+  },
+  {
+    "n_objects": 442,
+    "median_area": 866.5,
+    "mean_area": 1193.7285067873304,
+    "coverage": 0.5032,
+    "image": "M1 SMOOTH CD86 10X 2-Orthogonal Projection-04_c1-3",
+    "setting": "conservative"
+  },
+  {
+    "n_objects": 842,
+    "median_area": 397.0,
+    "mean_area": 441.6971496437055,
+    "coverage": 0.3547,
+    "image": "M2 TCPS CD206 10X 2_c1-3",
+    "setting": "default"
+  },
+  {
+    "n_objects": 558,
+    "median_area": 465.0,
+    "mean_area": 526.3817204301075,
+    "coverage": 0.2801,
+    "image": "M2 TCPS CD206 10X 2_c1-3",
+    "setting": "sensitive"
+  },
+  {
+    "n_objects": 865,
+    "median_area": 371.0,
+    "mean_area": 408.25664739884394,
+    "coverage": 0.3368,
+    "image": "M2 TCPS CD206 10X 2_c1-3",
+    "setting": "conservative"
+  },
+  {
+    "n_objects": 1338,
+    "median_area": 308.0,
+    "mean_area": 322.0396113602392,
+    "coverage": 0.4109,
+    "image": "NT SMOOTH CD68 10X 2-Orthogonal Projection-03_c1-3",
+    "setting": "default"
+  },
+  {
+    "n_objects": 1022,
+    "median_area": 340.0,
+    "mean_area": 358.36497064579254,
+    "coverage": 0.3493,
+    "image": "NT SMOOTH CD68 10X 2-Orthogonal Projection-03_c1-3",
+    "setting": "sensitive"
+  },
+  {
+    "n_objects": 1413,
+    "median_area": 292.0,
+    "mean_area": 303.0276008492569,
+    "coverage": 0.4083,
+    "image": "NT SMOOTH CD68 10X 2-Orthogonal Projection-03_c1-3",
+    "setting": "conservative"
+  },
+  {
+    "n_objects": 773,
+    "median_area": 331.0,
+    "mean_area": 349.84346701164293,
+    "coverage": 0.2579,
+    "image": "NT TCPS CD206 10X 3_c1-3",
+    "setting": "default"
+  },
+  {
+    "n_objects": 356,
+    "median_area": 364.5,
+    "mean_area": 400.97752808988764,
+    "coverage": 0.1361,
+    "image": "NT TCPS CD206 10X 3_c1-3",
+    "setting": "sensitive"
+  },
+  {
+    "n_objects": 834,
+    "median_area": 300.0,
+    "mean_area": 313.8333333333333,
+    "coverage": 0.2496,
+    "image": "NT TCPS CD206 10X 3_c1-3",
+    "setting": "conservative"
+  }
+]
