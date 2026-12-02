@@ -1,0 +1,29 @@
+{
+  "model_source": "../week7/homework_extra/runs/yolo11s_1280/weights/best.pt",
+  "imgsz_export": 224,
+  "original_pt": {
+    "size_MiB": 18.44,
+    "precision": 0.012508249100530918,
+    "recall": 0.01466275659824047,
+    "mAP50": 0.00025831080102361065,
+    "mAP50-95": 9.101297243719407e-05
+  },
+  "fp32_tflite": {
+    "file": "esp32_artifacts/best_fp32_224.tflite",
+    "size_MiB": 36.11,
+    "precision": 0.014456731774206486,
+    "recall": 0.012529992002132765,
+    "mAP50": 0.0002883926067860095,
+    "mAP50-95": 0.00010229886149963044
+  },
+  "int8_tflite": {
+    "file": "esp32_artifacts/best_int8_224.tflite",
+    "size_MiB": 9.58,
+    "precision": 0.012225027431107108,
+    "recall": 0.01466275659824047,
+    "mAP50": 0.0003023323847770006,
+    "mAP50-95": 9.434686630622024e-05
+  },
+  "compression_ratio_fp32": 0.51,
+  "compression_ratio_int8": 1.93
+}

@@ -1,0 +1,29 @@
+{
+  "Original .pt @224": {
+    "size_MiB": 18.43,
+    "precision": 0.004,
+    "recall": 0.016,
+    "mAP50": 0.0001,
+    "mAP50-95": 0.0
+  },
+  "FP32 TFLite": {
+    "size_MiB": 36.11,
+    "precision": 0.004,
+    "recall": 0.016,
+    "mAP50": 0.0001,
+    "mAP50-95": 0.0
+  },
+  "INT8 TFLite": {
+    "size_MiB": 9.58,
+    "precision": 0.003,
+    "recall": 0.012,
+    "mAP50": 0.0,
+    "mAP50-95": 0.0
+  },
+  "Retrained @1280": {
+    "precision": 0.0843,
+    "recall": 0.4649,
+    "mAP50": 0.0544,
+    "mAP50-95": 0.023
+  }
+}
