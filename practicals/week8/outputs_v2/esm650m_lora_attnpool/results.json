@@ -1,0 +1,42 @@
+{
+  "model_name": "facebook/esm2_t33_650M_UR50D",
+  "mode": "frozen",
+  "num_unfrozen_layers": 0,
+  "seed": 42,
+  "max_length": 400,
+  "batch_size": 1,
+  "improvements": [
+    "attn_pool",
+    "lora"
+  ],
+  "best_epoch_loss": 2,
+  "total_epochs": 5,
+  "patience": 3,
+  "val": {
+    "macro_f1": 0.5614,
+    "micro_f1": 0.7069,
+    "exact_match": 0.5342
+  },
+  "hpa_global_t05": {
+    "macro_f1": 0.3623,
+    "micro_f1": 0.5854,
+    "exact_match": 0.3931
+  },
+  "hpa_per_class_t": {
+    "macro_f1": 0.3579,
+    "micro_f1": 0.5958,
+    "exact_match": 0.3879
+  },
+  "best_per_class_thresholds": {
+    "Cytoplasm": 0.55,
+    "Nucleus": 0.4,
+    "Cell membrane": 0.55,
+    "Mitochondrion": 0.8,
+    "Endoplasmic reticulum": 0.85,
+    "Lysosome/Vacuole": 0.6,
+    "Golgi apparatus": 0.8,
+    "Peroxisome": 0.1
+  },
+  "peak_gpu_gb": 5.55,
+  "seconds_per_epoch": 2607.6
+}

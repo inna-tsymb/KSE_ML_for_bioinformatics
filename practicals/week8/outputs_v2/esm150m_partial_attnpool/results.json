@@ -1,0 +1,41 @@
+{
+  "model_name": "facebook/esm2_t30_150M_UR50D",
+  "mode": "partial",
+  "num_unfrozen_layers": 2,
+  "seed": 42,
+  "max_length": 400,
+  "batch_size": 2,
+  "improvements": [
+    "attn_pool"
+  ],
+  "best_epoch_loss": 2,
+  "total_epochs": 5,
+  "patience": 3,
+  "val": {
+    "macro_f1": 0.525,
+    "micro_f1": 0.6919,
+    "exact_match": 0.459
+  },
+  "hpa_global_t05": {
+    "macro_f1": 0.3546,
+    "micro_f1": 0.5945,
+    "exact_match": 0.3139
+  },
+  "hpa_per_class_t": {
+    "macro_f1": 0.3527,
+    "micro_f1": 0.5803,
+    "exact_match": 0.2947
+  },
+  "best_per_class_thresholds": {
+    "Cytoplasm": 0.4,
+    "Nucleus": 0.55,
+    "Cell membrane": 0.75,
+    "Mitochondrion": 0.45,
+    "Endoplasmic reticulum": 0.85,
+    "Lysosome/Vacuole": 0.55,
+    "Golgi apparatus": 0.4,
+    "Peroxisome": 0.15
+  },
+  "peak_gpu_gb": 1.52,
+  "seconds_per_epoch": 451.4
+}

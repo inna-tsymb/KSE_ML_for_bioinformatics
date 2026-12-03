@@ -1,0 +1,23 @@
+{
+  "model_name": "facebook/esm2_t12_35M_UR50D",
+  "mode": "partial",
+  "num_unfrozen_layers": 2,
+  "seed": 42,
+  "max_length": 400,
+  "batch_size": 4,
+  "best_epoch_loss": 3,
+  "total_epochs": 6,
+  "patience": 3,
+  "val": {
+    "macro_f1": 0.4636,
+    "micro_f1": 0.5653,
+    "exact_match": 0.2295
+  },
+  "hpa": {
+    "macro_f1": 0.3171,
+    "micro_f1": 0.4641,
+    "exact_match": 0.1724
+  },
+  "peak_gpu_gb": 3.68,
+  "seconds_per_epoch": 160.5
+}

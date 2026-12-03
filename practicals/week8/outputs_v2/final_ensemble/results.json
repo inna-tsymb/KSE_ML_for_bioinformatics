@@ -1,0 +1,41 @@
+{
+  "n_models": 15,
+  "models": [
+    "v1/esm150m_full",
+    "v1/esm150m_partial",
+    "v1/esm35m_full_es15",
+    "v1/esm35m_partial_es15",
+    "v2/esm150m_partial_all",
+    "v2/esm150m_partial_attnpool",
+    "v2/esm150m_partial_cosine",
+    "v2/esm150m_partial_focal",
+    "v2/esm150m_partial_long800",
+    "v2/esm150m_partial_oversample",
+    "v2/esm150m_partial_seed123",
+    "v2/esm150m_partial_seed42",
+    "v2/esm150m_partial_seed777",
+    "v2/esm650m_lora",
+    "v2/esm650m_lora_attnpool"
+  ],
+  "global_threshold": 0.65,
+  "hpa_global": {
+    "macro_f1": 0.3421,
+    "micro_f1": 0.5736,
+    "exact_match": 0.4083
+  },
+  "hpa_per_class": {
+    "macro_f1": 0.3401,
+    "micro_f1": 0.609,
+    "exact_match": 0.3628
+  },
+  "per_class_thresholds": {
+    "Cytoplasm": 0.55,
+    "Nucleus": 0.5,
+    "Cell membrane": 0.7,
+    "Mitochondrion": 0.55,
+    "Endoplasmic reticulum": 0.85,
+    "Lysosome/Vacuole": 0.6,
+    "Golgi apparatus": 0.65,
+    "Peroxisome": 0.7
+  }
+}

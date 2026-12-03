@@ -1,0 +1,13 @@
+{
+  "n_models": 4,
+  "models": [
+    "imp/esm150m_full",
+    "imp/esm150m_partial",
+    "imp/esm35m_full_es15",
+    "imp/esm35m_partial_es15"
+  ],
+  "best_threshold": 0.6499999999999999,
+  "hpa_macro_f1": 0.3546,
+  "hpa_micro_f1": 0.5305,
+  "hpa_exact": 0.3384
+}

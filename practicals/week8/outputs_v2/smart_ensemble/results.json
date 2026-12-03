@@ -1,0 +1,198 @@
+{
+  "best_ensemble": {
+    "name": "Top-5 by HPA per-class",
+    "models": [
+      "v2/esm150m_partial_focal",
+      "v2/esm150m_partial_seed777",
+      "v2/esm650m_lora_attnpool",
+      "v2/esm150m_partial_oversample",
+      "v2/esm150m_partial_attnpool"
+    ],
+    "hpa_05": 0.3733841306493812,
+    "hpa_pc": 0.41114506113825244,
+    "thresholds": {
+      "Cytoplasm": 0.5500000000000002,
+      "Nucleus": 0.40000000000000013,
+      "Cell membrane": 0.30000000000000004,
+      "Mitochondrion": 0.7500000000000002,
+      "Endoplasmic reticulum": 0.5500000000000002,
+      "Lysosome/Vacuole": 0.3500000000000001,
+      "Golgi apparatus": 0.40000000000000013,
+      "Peroxisome": 0.25000000000000006
+    }
+  },
+  "all_ensembles": [
+    {
+      "name": "Top-3 by HPA@0.5",
+      "models": [
+        "v2/esm650m_lora",
+        "v2/esm650m_lora_attnpool",
+        "v2/esm150m_partial_attnpool"
+      ],
+      "hpa_05": 0.3705807505549103,
+      "hpa_pc": 0.43945180888512736,
+      "thresholds": {
+        "Cytoplasm": 0.5500000000000002,
+        "Nucleus": 0.30000000000000004,
+        "Cell membrane": 0.15000000000000002,
+        "Mitochondrion": 0.6000000000000002,
+        "Endoplasmic reticulum": 0.5000000000000001,
+        "Lysosome/Vacuole": 0.6000000000000002,
+        "Golgi apparatus": 0.20000000000000004,
+        "Peroxisome": 0.15000000000000002
+      }
+    },
+    {
+      "name": "Top-5 by HPA@0.5",
+      "models": [
+        "v2/esm650m_lora",
+        "v2/esm650m_lora_attnpool",
+        "v2/esm150m_partial_attnpool",
+        "v2/esm150m_partial_cosine",
+        "v2/esm150m_partial_seed42"
+      ],
+      "hpa_05": 0.3675695133605621,
+      "hpa_pc": 0.42203380428604553,
+      "thresholds": {
+        "Cytoplasm": 0.5500000000000002,
+        "Nucleus": 0.25000000000000006,
+        "Cell membrane": 0.20000000000000004,
+        "Mitochondrion": 0.7500000000000002,
+        "Endoplasmic reticulum": 0.40000000000000013,
+        "Lysosome/Vacuole": 0.3500000000000001,
+        "Golgi apparatus": 0.25000000000000006,
+        "Peroxisome": 0.15000000000000002
+      }
+    },
+    {
+      "name": "Top-3 by HPA per-class",
+      "models": [
+        "v2/esm150m_partial_focal",
+        "v2/esm150m_partial_seed777",
+        "v2/esm650m_lora_attnpool"
+      ],
+      "hpa_05": 0.3671336643352258,
+      "hpa_pc": 0.40548813440846,
+      "thresholds": {
+        "Cytoplasm": 0.6000000000000002,
+        "Nucleus": 0.3500000000000001,
+        "Cell membrane": 0.20000000000000004,
+        "Mitochondrion": 0.6500000000000001,
+        "Endoplasmic reticulum": 0.6500000000000001,
+        "Lysosome/Vacuole": 0.45000000000000007,
+        "Golgi apparatus": 0.25000000000000006,
+        "Peroxisome": 0.15000000000000002
+      }
+    },
+    {
+      "name": "Top-5 by HPA per-class",
+      "models": [
+        "v2/esm150m_partial_focal",
+        "v2/esm150m_partial_seed777",
+        "v2/esm650m_lora_attnpool",
+        "v2/esm150m_partial_oversample",
+        "v2/esm150m_partial_attnpool"
+      ],
+      "hpa_05": 0.3733841306493812,
+      "hpa_pc": 0.41114506113825244,
+      "thresholds": {
+        "Cytoplasm": 0.5500000000000002,
+        "Nucleus": 0.40000000000000013,
+        "Cell membrane": 0.30000000000000004,
+        "Mitochondrion": 0.7500000000000002,
+        "Endoplasmic reticulum": 0.5500000000000002,
+        "Lysosome/Vacuole": 0.3500000000000001,
+        "Golgi apparatus": 0.40000000000000013,
+        "Peroxisome": 0.25000000000000006
+      }
+    },
+    {
+      "name": "650M models only",
+      "models": [
+        "v2/esm650m_lora",
+        "v2/esm650m_lora_attnpool"
+      ],
+      "hpa_05": 0.3700520827410142,
+      "hpa_pc": 0.44175927342965415,
+      "thresholds": {
+        "Cytoplasm": 0.6500000000000001,
+        "Nucleus": 0.25000000000000006,
+        "Cell membrane": 0.15000000000000002,
+        "Mitochondrion": 0.7500000000000002,
+        "Endoplasmic reticulum": 0.45000000000000007,
+        "Lysosome/Vacuole": 0.8500000000000002,
+        "Golgi apparatus": 0.1,
+        "Peroxisome": 0.15000000000000002
+      }
+    },
+    {
+      "name": "Focal + 3 seeds",
+      "models": [
+        "v2/esm150m_partial_focal",
+        "v2/esm150m_partial_seed123",
+        "v2/esm150m_partial_seed42",
+        "v2/esm150m_partial_seed777"
+      ],
+      "hpa_05": 0.353089422574391,
+      "hpa_pc": 0.4025013774930407,
+      "thresholds": {
+        "Cytoplasm": 0.5000000000000001,
+        "Nucleus": 0.25000000000000006,
+        "Cell membrane": 0.30000000000000004,
+        "Mitochondrion": 0.7500000000000002,
+        "Endoplasmic reticulum": 0.5500000000000002,
+        "Lysosome/Vacuole": 0.15000000000000002,
+        "Golgi apparatus": 0.30000000000000004,
+        "Peroxisome": 0.20000000000000004
+      }
+    },
+    {
+      "name": "650M + focal + seeds",
+      "models": [
+        "v2/esm150m_partial_focal",
+        "v2/esm150m_partial_seed42",
+        "v2/esm650m_lora",
+        "v2/esm650m_lora_attnpool",
+        "v2/esm150m_partial_seed777",
+        "v2/esm150m_partial_seed123"
+      ],
+      "hpa_05": 0.3560989425486182,
+      "hpa_pc": 0.432311874840068,
+      "thresholds": {
+        "Cytoplasm": 0.5500000000000002,
+        "Nucleus": 0.30000000000000004,
+        "Cell membrane": 0.30000000000000004,
+        "Mitochondrion": 0.6500000000000001,
+        "Endoplasmic reticulum": 0.5500000000000002,
+        "Lysosome/Vacuole": 0.40000000000000013,
+        "Golgi apparatus": 0.25000000000000006,
+        "Peroxisome": 0.20000000000000004
+      }
+    },
+    {
+      "name": "All models with HPA@0.5 >= 0.34",
+      "models": [
+        "v2/esm150m_partial_attnpool",
+        "v2/esm150m_partial_cosine",
+        "v2/esm150m_partial_long800",
+        "v2/esm150m_partial_seed123",
+        "v2/esm150m_partial_seed42",
+        "v2/esm150m_partial_seed777",
+        "v2/esm650m_lora",
+        "v2/esm650m_lora_attnpool"
+      ],
+      "hpa_05": 0.3602083240516332,
+      "hpa_pc": 0.4110678654453336,
+      "thresholds": {
+        "Cytoplasm": 0.5000000000000001,
+        "Nucleus": 0.25000000000000006,
+        "Cell membrane": 0.20000000000000004,
+        "Mitochondrion": 0.7000000000000002,
+        "Endoplasmic reticulum": 0.45000000000000007,
+        "Lysosome/Vacuole": 0.20000000000000004,
+        "Golgi apparatus": 0.20000000000000004,
+        "Peroxisome": 0.1
+      }
+    }
+  ]
+}

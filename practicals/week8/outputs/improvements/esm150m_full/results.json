@@ -1,0 +1,23 @@
+{
+  "model_name": "facebook/esm2_t30_150M_UR50D",
+  "mode": "full",
+  "num_unfrozen_layers": -1,
+  "seed": 42,
+  "max_length": 400,
+  "batch_size": 1,
+  "best_epoch_loss": 3,
+  "total_epochs": 6,
+  "patience": 3,
+  "val": {
+    "macro_f1": 0.5258,
+    "micro_f1": 0.639,
+    "exact_match": 0.3643
+  },
+  "hpa": {
+    "macro_f1": 0.3441,
+    "micro_f1": 0.5299,
+    "exact_match": 0.2446
+  },
+  "peak_gpu_gb": 3.68,
+  "seconds_per_epoch": 2094.1
+}

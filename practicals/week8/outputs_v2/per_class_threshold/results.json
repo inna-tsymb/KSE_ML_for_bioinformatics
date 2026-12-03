@@ -1,0 +1,62 @@
+{
+  "esm150m_full": {
+    "hpa_global_t05": 0.3441,
+    "hpa_per_class_t": 0.3461,
+    "improvement": 0.002,
+    "thresholds": {
+      "Cytoplasm": 0.35,
+      "Nucleus": 0.5,
+      "Cell membrane": 0.7,
+      "Mitochondrion": 0.85,
+      "Endoplasmic reticulum": 0.85,
+      "Lysosome/Vacuole": 0.7,
+      "Golgi apparatus": 0.85,
+      "Peroxisome": 0.85
+    }
+  },
+  "esm150m_partial": {
+    "hpa_global_t05": 0.3381,
+    "hpa_per_class_t": 0.3659,
+    "improvement": 0.0278,
+    "thresholds": {
+      "Cytoplasm": 0.5,
+      "Nucleus": 0.5,
+      "Cell membrane": 0.8,
+      "Mitochondrion": 0.85,
+      "Endoplasmic reticulum": 0.8,
+      "Lysosome/Vacuole": 0.75,
+      "Golgi apparatus": 0.8,
+      "Peroxisome": 0.85
+    }
+  },
+  "esm35m_full_es15": {
+    "hpa_global_t05": 0.3415,
+    "hpa_per_class_t": 0.352,
+    "improvement": 0.0105,
+    "thresholds": {
+      "Cytoplasm": 0.45,
+      "Nucleus": 0.55,
+      "Cell membrane": 0.75,
+      "Mitochondrion": 0.8,
+      "Endoplasmic reticulum": 0.7,
+      "Lysosome/Vacuole": 0.75,
+      "Golgi apparatus": 0.7,
+      "Peroxisome": 0.85
+    }
+  },
+  "esm35m_partial_es15": {
+    "hpa_global_t05": 0.3171,
+    "hpa_per_class_t": 0.3331,
+    "improvement": 0.016,
+    "thresholds": {
+      "Cytoplasm": 0.45,
+      "Nucleus": 0.45,
+      "Cell membrane": 0.8,
+      "Mitochondrion": 0.85,
+      "Endoplasmic reticulum": 0.75,
+      "Lysosome/Vacuole": 0.7,
+      "Golgi apparatus": 0.7,
+      "Peroxisome": 0.85
+    }
+  }
+}
